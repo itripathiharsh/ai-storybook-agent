@@ -1,0 +1,41 @@
+# Environment variables & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Dynamic runtime outputs (sample_output is preserved as official deliverable)
+output/
+output_*/
+cache/
+.cache/
+
+# Agent & IDE internal folders
+.agents/
+.system_generated/
+.tempmediaStorage/

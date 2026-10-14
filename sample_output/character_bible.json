@@ -1,0 +1,43 @@
+{
+  "name": "Leo",
+  "age": 6,
+  "species_or_type": "young brave adventurer child",
+  "face": {
+    "skin_tone_hex": "#F5D0A9",
+    "eye_shape_and_color_hex": "wide sparkling hazel eyes #5D4037",
+    "hair_style_length_color_hex": "tousled wavy chestnut-brown curls #3E2723",
+    "distinguishing_marks": "a constellation of playful freckles across the nose"
+  },
+  "body": {
+    "height_impression": "child-sized, energetic, pint-sized",
+    "build": "nimble and sturdy rounded child build"
+  },
+  "wardrobe": {
+    "top_garment": "cozy moss-green knit sweater #4A7C59",
+    "bottom_garment": "roll-cuff indigo denim overalls #2C4D75",
+    "footwear": "bright puddle-jumping yellow rain boots #E5A93C",
+    "signature_accessory": "a glowing brass acorn-lantern tied with a ruby cord #FFA000"
+  },
+  "personality_traits": [
+    "curious",
+    "brave",
+    "kind-hearted"
+  ],
+  "signature_pose_and_expression": "standing tall with hands on hips, a bright curious grin",
+  "art_style_lock": "soft watercolor children's book illustration, rounded shapes, warm palette, thick gentle outlines, high-detail gouache texture, soft natural lighting",
+  "negative_constraints": [
+    "never change hair color or hairstyle",
+    "never change clothing items or garment colors",
+    "signature accessory must be clearly visible in every single image",
+    "no photorealism or 3D render artifacts",
+    "no scary or threatening elements",
+    "no text, letters, captions, or typography inside the illustration image"
+  ],
+  "descriptor_block": "MAIN CHARACTER SPECIFICATION: Leo, a 6-year-old young brave adventurer child. Face: skin/fur #F5D0A9, eyes wide sparkling hazel eyes #5D4037, hair/head tousled wavy chestnut-brown curls #3E2723, marks: a constellation of playful freckles across the nose. Body: child-sized, energetic, pint-sized, nimble and sturdy rounded child build. Outfit: cozy moss-green knit sweater #4A7C59, roll-cuff indigo denim overalls #2C4D75, footwear bright puddle-jumping yellow rain boots #E5A93C. MANDATORY SIGNATURE ACCESSORY (ALWAYS VISIBLE): a glowing brass acorn-lantern tied with a ruby cord #FFA000. Personality: curious, brave, kind-hearted. Art Style: soft watercolor children's book illustration, rounded shapes, warm palette, thick gentle outlines, high-detail gouache texture, soft natural lighting. Accompanying small friend: Pip (glowing azure flutter-moth, colors: bioluminescent sky-blue #00B4D8, leaves a trail of soft harmless golden stardust).",
+  "companion": {
+    "name": "Pip",
+    "species": "glowing azure flutter-moth",
+    "colors_hex": "bioluminescent sky-blue #00B4D8",
+    "distinguishing_traits": "leaves a trail of soft harmless golden stardust"
+  }
+}

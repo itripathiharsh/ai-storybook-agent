@@ -1,0 +1,67 @@
+[
+  {
+    "page_number": 1,
+    "beat_title": "The Sunny Meadow",
+    "story_text": "At the sunny edge of Willow Brook, Leo loved exploring green hills. With his trusty golden acorn-lantern held high, every rustling bush promised wonder. Today, a playful breeze whispered a secret just waiting to be found.",
+    "scene_description": "Leo standing proudly in a rolling meadow speckled with yellow dandelions, warm morning sunshine, quaint cottage roof in the distant background.",
+    "character_pose_and_emotion": "Leo looking into the distance with wide curious eyes and an eager adventurous grin.",
+    "setting_details": "Rolling green hills, buttercups, dandelions, soft puffy clouds in azure sky.",
+    "color_mood": "Warm golden morning light, fresh greens (#A7D7C5), bright sky blue.",
+    "visual_prompt": "",
+    "image_path": "output/page_1.png",
+    "consistency_score": null,
+    "consistency_notes": null
+  },
+  {
+    "page_number": 2,
+    "beat_title": "The Mossy Gate",
+    "story_text": "Behind a curtain of climbing ivy, Leo spotted an ancient stone wall. Hidden right between the stones was a mysterious wrought-iron gate. His golden acorn-lantern softly hummed, casting a warm golden light upon the keyhole.",
+    "scene_description": "Leo pushing aside thick ivy vines to discover a secret arched garden gate, warm light peeking through the keyhole.",
+    "character_pose_and_emotion": "Leo stepping forward cautiously with one hand gently parting the ivy, expression of awe.",
+    "setting_details": "Weathered ancient stone wall, lush green ivy vines, ornate iron gate, dancing sunbeams.",
+    "color_mood": "Mysterious emerald greens, mossy stone greys, soft beams of warm sunlight.",
+    "visual_prompt": "",
+    "image_path": "output/page_2.png",
+    "consistency_score": null,
+    "consistency_notes": null
+  },
+  {
+    "page_number": 3,
+    "beat_title": "The Magical Garden",
+    "story_text": "The iron gate clicked open into a breathtaking wonderland! Giant glowing mushrooms illuminated winding cobblestone paths, and petals sparkled like gems. Leo laughed with delight as floating fireflies danced around his boots.",
+    "scene_description": "Leo standing inside the enchanted garden, surrounded by luminous bioluminescent plants, giant gentle mushrooms, and floating magical sparkles.",
+    "character_pose_and_emotion": "Leo with arms spread wide in wonder, looking up at the glowing canopy with joyous excitement.",
+    "setting_details": "Giant turquoise and coral glowing mushrooms, sparkling spiral flowers, cobblestone trail.",
+    "color_mood": "Magical twilight glow, bioluminescent cyan, soft lavender, radiant warm gold.",
+    "visual_prompt": "",
+    "image_path": "output/page_3.png",
+    "consistency_score": null,
+    "consistency_notes": null
+  },
+  {
+    "page_number": 4,
+    "beat_title": "A Brave Step Forward",
+    "story_text": "Across a sparkling silver stream, a tiny crystal flower was tangled in gentle reeds. Taking a deep, steady breath, Leo stepped bravely onto the smooth stones. With patient, kind hands, he gently guided the blossom free.",
+    "scene_description": "Leo carefully balancing on smooth river stones to gently free a glowing crystal blossom, his golden acorn-lantern shining steady courage across the rippling water.",
+    "character_pose_and_emotion": "Leo kneeling gently forward on a mossy stepping stone, focused, caring, and determined.",
+    "setting_details": "Shimmering stream with glowing water ripples, smooth river pebbles, tangled reeds, crystal flower.",
+    "color_mood": "Deep twilight blues, glistening river silver, comforting amber lantern warmth.",
+    "visual_prompt": "",
+    "image_path": "output/page_4.png",
+    "consistency_score": null,
+    "consistency_notes": null
+  },
+  {
+    "page_number": 5,
+    "beat_title": "The Warm Journey Home",
+    "story_text": "The whole magical garden shimmered in grateful harmony as evening fell. Leo knew true bravery meant listening with curiosity and helping with kindness. Holding his warm golden acorn-lantern, he smiled, ready for tomorrow's dreams.",
+    "scene_description": "Leo sitting peacefully on a mossy log beneath blooming twilight branches, the garden glowing softly behind him as warm cottage smoke rises in the distance.",
+    "character_pose_and_emotion": "Leo sitting comfortably with knees tucked, smiling serenely with proud, gentle happiness.",
+    "setting_details": "Golden twilight sky, flowering canopy, resting lantern, cozy distant cottage glow.",
+    "color_mood": "Warm sunset peach (#FFA07A), golden honey, peaceful indigo twilight.",
+    "visual_prompt": "",
+    "image_path": "output/page_5.png",
+    "consistency_score": null,
+    "consistency_notes": null
+  }
+]

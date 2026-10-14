@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Storybook Visual Methods Showcase</title>
+  <style>
+    :root {
+      --bg: #0B0F19;
+      --card-bg: rgba(22, 30, 49, 0.75);
+      --border: rgba(255, 255, 255, 0.1);
+      --accent: #38BDF8;
+      --accent-grad: linear-gradient(135deg, #38BDF8, #818CF8);
+      --text: #F1F5F9;
+      --text-muted: #94A3B8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      padding: 40px 24px;
+      line-height: 1.6;
+    }
+    .header {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto 50px;
+    }
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      background: var(--accent-grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
+    }
+    .header p {
+      color: var(--text-muted);
+      font-size: 1.15rem;
+    }
+    .section-title {
+      font-size: 1.6rem;
+      margin: 40px 0 20px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      color: #E2E8F0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+    .card {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(56, 189, 248, 0.4);
+    }
+    .card-media {
+      background: #060911;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 1;
+      padding: 16px;
+    }
+    .card-media img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+    .card-info {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      width: fit-content;
+    }
+    .badge-vector { background: rgba(56, 189, 248, 0.15); color: #38BDF8; }
+    .badge-scene { background: rgba(52, 211, 153, 0.15); color: #34D399; }
+    .badge-anim { background: rgba(244, 114, 182, 0.15); color: #F472B6; }
+    .badge-hybrid { background: rgba(251, 191, 36, 0.15); color: #FBBF24; }
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>All Visual Generation Methods Showcase</h1>
+    <p>100% Free, Open-Source Vector Characters, Procedural Atmospheric Scenes, Smooth 2D Animations & Combined Pipeline</p>
+  </div>
+
+  <!-- METHOD 1: DICEBEAR AVATARS -->
+  <h2 class="section-title">Method 1: Open-Source Vector Character Archetypes (DiceBear)</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="card-media"><img src="generated_samples/adventurer_hero.png" alt="Adventurer"></div>
+      <div class="card-info">
+        <span class="badge badge-vector">DiceBear Adventurer</span>
+        <div class="card-title">Captain Comet</div>
+        <p class="card-desc">Expressive vector hero archetype with crisp lines, customizable hair, skin tone, and expressions.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-media"><img src="generated_samples/lorelei_hero.png" alt="Lorelei"></div>
+      <div class="card-info">
+        <span class="badge badge-vector">DiceBear Lorelei</span>
+        <div class="card-title">Super Sammy / Explorer</div>
+        <p class="card-desc">Modern storybook character with stylized hair and gentle facial features.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-media"><img src="generated_samples/bottts_robot.png" alt="Bottts"></div>
+      <div class="card-info">
+        <span class="badge badge-vector">DiceBear Bottts</span>
+        <div class="card-title">Gizmo Spark (Robot)</div>
+        <p class="card-desc">Playful robot with modular antennas, chassis colors, and friendly digital eye sensors.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-media"><img src="generated_samples/avataaars_hero.png" alt="Avataaars"></div>
+      <div class="card-info">
+        <span class="badge badge-vector">DiceBear Avataaars</span>
+        <div class="card-title">Hero Kid</div>
+        <p class="card-desc">Clean, universally recognized cartoon avatar with high contrast and friendly styling.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-media"><img src="generated_samples/micah_hero.png" alt="Micah"></div>
+      <div class="card-info">
+        <span class="badge badge-vector">DiceBear Micah</span>
+        <div class="card-title">Leo with Glasses</div>
+        <p class="card-desc">Artistic, quirky children's book style with round specs and expressive linework.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-media"><img src="generated_samples/personas_hero.png" alt="Personas"></div>
+      <div class="card-info">
+        <span class="badge badge-vector">DiceBear Personas</span>
+        <div class="card-title">Story Hero</div>
+        <p class="card-desc">Minimalist, friendly human persona with soft geometric shapes.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- METHOD 2: PROCEDURAL VECTOR SCENES -->
+  <h2 class="section-title">Method 2: Rich Procedural Vector Scenes (resvg-py)</h2>
+  <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));">
+    <div class="card">
+      <div class="card-media"><img src="generated_samples/scene_metropolis.png" alt="Metropolis Scene"></div>
+      <div class="card-info">
+        <span class="badge badge-scene">Procedural Vector</span>
+        <div class="card-title">Metropolis Sunset Skyline</div>
+        <p class="card-desc">Multi-layer skyline with linear twilight gradients, glowing horizon, lit skyscraper windows, drifting clouds, and integrated storybook text card.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-media"><img src="generated_samples/scene_magical_garden.png" alt="Magical Garden Scene"></div>
+      <div class="card-info">
+        <span class="badge badge-scene">Procedural Vector</span>
+        <div class="card-title">Magical Garden at Twilight</div>
+        <p class="card-desc">Rolling hills, crescent moon with soft aura, giant glowing bioluminescent mushrooms, golden lantern radial lighting, and dancing fireflies.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- METHOD 3: COMBINED PIPELINE (ROBUST INTEGRATION) -->
+  <h2 class="section-title">Method 3: Combined Robust Pipeline (All Together)</h2>
+  <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));">
+    <div class="card">
+      <div class="card-media"><img src="generated_samples/scene_combined_metropolis_adventurer.png" alt="Combined Metropolis"></div>
+      <div class="card-info">
+        <span class="badge badge-hybrid">Combined Pipeline</span>
+        <div class="card-title">Metropolis + Adventurer Avatar</div>
+        <p class="card-desc">DiceBear vector hero embedded seamlessly into the procedural cityscape, wearing a flowing superhero cape with speed trails and story card.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-media"><img src="generated_samples/scene_combined_garden_lorelei.png" alt="Combined Garden"></div>
+      <div class="card-info">
+        <span class="badge badge-hybrid">Combined Pipeline</span>
+        <div class="card-title">Magical Garden + Lorelei Character</div>
+        <p class="card-desc">DiceBear character holding the glowing acorn lantern inside the bioluminescent enchanted garden with radial lighting falloff.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- METHOD 4: SMOOTH 2D ANIMATIONS -->
+  <h2 class="section-title">Method 4: Smooth 2D Vector Animations (WebP / GIF)</h2>
+  <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));">
+    <div class="card">
+      <div class="card-media"><img src="generated_samples/superman_flying_animation.gif" alt="Animated Flight"></div>
+      <div class="card-info">
+        <span class="badge badge-anim">22 FPS Vector Animation</span>
+        <div class="card-title">Stylized Superhero Hover & Flight</div>
+        <p class="card-desc">24 interpolated SVG keyframes rendered via resvg: sine-wave vertical hover, 4-phase fluttering cape wave, pulsing sun aura, and horizontal cloud drift.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-media"><img src="generated_samples/dicebear_flying_animation.gif" alt="Dicebear Flight"></div>
+      <div class="card-info">
+        <span class="badge badge-anim">22 FPS Vector Animation</span>
+        <div class="card-title">DiceBear Adventurer Flight</div>
+        <p class="card-desc">DiceBear vector character animated in flight with fluttering cape, moving skyline background, and drifting sunset clouds.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

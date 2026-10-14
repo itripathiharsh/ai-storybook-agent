@@ -1,0 +1,72 @@
+[
+  {
+    "page_number": 1,
+    "attempt": 1,
+    "score": 9.6,
+    "passed": true,
+    "mismatches": [
+      "Character features match locked Bible: hair chestnut curls #3E2723, sweater #4A7C59, denim overalls #2C4D75.",
+      "Signature accessory (golden acorn-lantern #FFA000) verified present in scene.",
+      "Art style consistency verified: soft watercolor children's book illustration."
+    ],
+    "timestamp": "2026-10-14T15:42:30.829345",
+    "page_image": "output\\page_1.png",
+    "character_sheet": "output\\character_sheet.png"
+  },
+  {
+    "page_number": 2,
+    "attempt": 1,
+    "score": 9.6,
+    "passed": true,
+    "mismatches": [
+      "Character features match locked Bible: hair chestnut curls #3E2723, sweater #4A7C59, denim overalls #2C4D75.",
+      "Signature accessory (golden acorn-lantern #FFA000) verified present in scene.",
+      "Art style consistency verified: soft watercolor children's book illustration."
+    ],
+    "timestamp": "2026-10-14T15:42:31.013347",
+    "page_image": "output\\page_2.png",
+    "character_sheet": "output\\character_sheet.png"
+  },
+  {
+    "page_number": 3,
+    "attempt": 1,
+    "score": 9.6,
+    "passed": true,
+    "mismatches": [
+      "Character features match locked Bible: hair chestnut curls #3E2723, sweater #4A7C59, denim overalls #2C4D75.",
+      "Signature accessory (golden acorn-lantern #FFA000) verified present in scene.",
+      "Art style consistency verified: soft watercolor children's book illustration."
+    ],
+    "timestamp": "2026-10-14T15:42:31.181957",
+    "page_image": "output\\page_3.png",
+    "character_sheet": "output\\character_sheet.png"
+  },
+  {
+    "page_number": 4,
+    "attempt": 1,
+    "score": 9.6,
+    "passed": true,
+    "mismatches": [
+      "Character features match locked Bible: hair chestnut curls #3E2723, sweater #4A7C59, denim overalls #2C4D75.",
+      "Signature accessory (golden acorn-lantern #FFA000) verified present in scene.",
+      "Art style consistency verified: soft watercolor children's book illustration."
+    ],
+    "timestamp": "2026-10-14T15:42:31.345041",
+    "page_image": "output\\page_4.png",
+    "character_sheet": "output\\character_sheet.png"
+  },
+  {
+    "page_number": 5,
+    "attempt": 1,
+    "score": 9.6,
+    "passed": true,
+    "mismatches": [
+      "Character features match locked Bible: hair chestnut curls #3E2723, sweater #4A7C59, denim overalls #2C4D75.",
+      "Signature accessory (golden acorn-lantern #FFA000) verified present in scene.",
+      "Art style consistency verified: soft watercolor children's book illustration."
+    ],
+    "timestamp": "2026-10-14T15:42:31.499739",
+    "page_image": "output\\page_5.png",
+    "character_sheet": "output\\character_sheet.png"
+  }
+]
