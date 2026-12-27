@@ -38,8 +38,8 @@ flowchart TD
 ### 2. Installation
 Clone the repository and install dependencies:
 ```bash
-git clone https://github.com/itripathiharsh/WO-H-Assignement.git
-cd WO-H-Assignement
+git clone https://github.com/itripathiharsh/ai-storybook-agent.git
+cd ai-storybook-agent
 pip install -r requirements.txt
 ```
 
